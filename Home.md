@@ -3,7 +3,7 @@ CS373-idb is the final project for CS373 Software Engineering at the University 
 
 Our group has chosen to implement a Music Database that we are calling **SWEet Music**. 
 
-At its' core, **SWEet Music** is a service that provides details on your favorite artists, tracks, and albums.
+At it's core, **SWEet Music** is a service that provides details on your favorite artists, tracks, and albums.
 
 # Group Members
 Xavier **Micah** Ramirez | 
