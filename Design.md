@@ -33,6 +33,8 @@ The Tracks are:
 * Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
 
 ## Artists
+**/artists**<br>
+This GET request will return an array of artists with their information (for sorting). The use case would be to generate enough artists to display on the table for at *least* one page.
 
 ## Albums
 
