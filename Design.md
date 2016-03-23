@@ -39,7 +39,7 @@ The Tracks are:
 This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
 
 ### GET Specific Artist(s)
-**/artists/ids={artist_ids}**
+**/artists?ids={artist_ids}**
 This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
 
 ## Albums
@@ -48,10 +48,14 @@ This GET request will return an array of artists. The artists are determined by 
 This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
 
 ### GET Specific Album(s)
-**/albums/ids={album_ids}**<br>
+**/albums?ids={album_ids}**<br>
 This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
 
 ## Tracks
 ### GET List of Arbitrary Tracks
 **/tracks**<br>
 This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
+
+### GET Specific Track(s)
+**/tracks?ids={track_ids}**<br>
+This GET request will return an array of tracks. The tracks are determined by the ids provided, where {track_ids} is a comma separated list of tracks.
