@@ -25,6 +25,10 @@ The Albums are:
 ### GET Tracks from Spotify
 **/get_tracks**<br>
 This GET requests three specific tracks from Spotify's Web API to use for Part 1's static content requirement.
+The Tracks are:
+* Drop the Game - **4KtrE35pTuqwNc22QP58RT**
+* Landed on Mars - **6SXRLE3kFht3wi0glxDueW**
+* Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
 
 ## Artists
 
