@@ -13,7 +13,7 @@ Kristine Domingo |
 [https://github.com/kristinedomingo](https://github.com/kristinedomingo)
 
 Daniel Abrego |
-[https://github.com/dabrego22](https://github.com/dabrego22)
+[https://github.com/dabrego22](dabrego22)
 
 Ragan Behrens
 
