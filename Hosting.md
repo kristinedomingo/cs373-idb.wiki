@@ -30,8 +30,8 @@ these credentials and unzip the contents into a folder (for example, `Downloads/
 1. First, source the environment file for the application's cluster (`source docker.env`). 
 2. Log in to [Docker Hub](https://hub.docker.com/) (`docker login`).
 3. Build and push each image the application contains. Run the following commands, where
-{DOCKER_HUB_USERNAME} is the username for Docker Hub, {IMAGE_NAME_APP} is the name
-of the image, and {SERVICE_NAME} is the name of the service.
+`{DOCKER_HUB_USERNAME}` is the username for Docker Hub, `{IMAGE_NAME_APP}` is the name
+of the image, and `{SERVICE_NAME}` is the name of the service.
 ~~~
     docker build -t ${DOCKER_HUB_USERNAME}/${IMAGE_NAME_APP} {SERVICE_NAME}
     docker push ${DOCKER_HUB_USERNAME}/${IMAGE_NAME_APP}
