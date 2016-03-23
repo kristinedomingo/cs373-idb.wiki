@@ -4,9 +4,9 @@ sweetmusic.apiary.io
 ## Static Content
 For Part 1 static content was required since the back-end and database were not yet required.  
 
-Each request is a simple GET that will respond with exact content for specific (hard-coded) id's from Spotify.<br>
-This means that while this content is "static" it will reflect up to date information from Spotify's servers regarding the specific content with each new request.  
-These specific routes are used for the lists used in the Artists, Albums and Tracks tabs.<br>
+Each request is a simple GET that will respond with exact content for specific (hard-coded) id's from Spotify.
+This means that while this content is "static" it will reflect up to date information from Spotify's servers regarding the specific content with each new request.
+These specific routes are used for the lists used in the Artists, Albums and Tracks tabs.
 
 ### GET Artists from Spotify
 **/get_artists**<br>
