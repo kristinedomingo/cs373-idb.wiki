@@ -1,5 +1,5 @@
 #RESTful API
-sweetmusic.apiary.io
+http://sweetmusic.apiary.io
 
 ## Static Content
 
@@ -34,7 +34,8 @@ The Tracks are:
 * Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
 
 ## Artists
-The routes related to Artists were not required for Part 1. These routes are mock ups for the next Parts in the project. In General the routes related to Artists will cover two functions:
+**MOCK UP - routes are not implemented yet**   
+The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
 
 1.  Provide a List of Arbitrary Artists
 2.  Provide Specific Artists
@@ -48,8 +49,12 @@ This GET request will return an array of artists with their information. The use
 This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
 
 ## Albums
+**MOCK UP - routes are not implemented yet**   
+The routes below are for getting information regarding Albums. Ideally the album specific API would be able to do two things:
+
 1. Provide a List of Arbitrary Albums
 2. Provide Specific Albums
+
 ### GET List of Arbitrary Albums
 `/albums`<br>
 This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
@@ -59,8 +64,12 @@ This GET request will return an array of albums with their information. The use 
 This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
 
 ## Tracks
+**MOCK UP - routes are not implemented yet**   
+The routes below are for getting information regarding Tracks. Ideally the track specific API would be able to do two things:
+
 1.  Provide a List of Arbitrary Tracks
 2.  Provide Specific Tracks
+
 ### GET List of Arbitrary Tracks
 `/tracks`<br>
 This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
