@@ -1,6 +1,6 @@
 #RESTful API
 
-## Group Static Content
+## Static Content
 
 ### Pull Artists from Spotify
 
