@@ -12,7 +12,8 @@ Xavier **Micah** Ramirez |
 Kristine Domingo | 
 [https://github.com/kristinedomingo](https://github.com/kristinedomingo)
 
-Daniel Abrego
+Daniel Abrego |
+[https://github.com/dabrego22](https://github.com/dabrego22)
 
 Ragan Behrens
 
