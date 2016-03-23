@@ -10,7 +10,7 @@ This means that while this content is "static" it will reflect up to date inform
 These specific routes are used for the lists used in the Artists, Albums and Tracks tabs.
 
 ### GET Artists from Spotify
-**/get_artists**<br>
+`/get_artists`<br>
 This GET requests three specific artists from Spotify's Web API to use for Part 1's static content requirement.
 The Artists are:
 * Chet Faker - **2Q0MyH5YMI5HPQjFjlq5g3**
@@ -18,7 +18,7 @@ The Artists are:
 * Jack Ü - **1HxJeLhIuegM3KgvPn8sTa**
 
 ### GET Albums from Spotify
-**/get_albums**<br>
+`/get_albums`<br>
 This GET requests three specific albums from Spotify's Web API to use for Part 1's static content requirement.
 The Albums are:
 * 1998 Melbourne Edition - **11wzEOXFI1wgBHxKcsbacJ**
@@ -26,7 +26,7 @@ The Albums are:
 * Skrillex and Diplo present Jack Ü - **6bfkwBrGYKJFk6Z4QVyjxd**
 
 ### GET Tracks from Spotify
-**/get_tracks**<br>
+`/get_tracks`<br>
 This GET requests three specific tracks from Spotify's Web API to use for Part 1's static content requirement.
 The Tracks are:
 * Drop the Game - **4KtrE35pTuqwNc22QP58RT**
@@ -35,27 +35,27 @@ The Tracks are:
 
 ## Artists
 ### GET List of Arbitrary Artists
-**/artists**<br>
+`/artists`<br>
 This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
 
 ### GET Specific Artist(s)
-**/artists?ids={artist_ids}**
+`/artists?ids={artist_ids}`<br>
 This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
 
 ## Albums
 ### GET List of Arbitrary Albums
-**/albums**<br>
+`/albums`<br>
 This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
 
 ### GET Specific Album(s)
-**/albums?ids={album_ids}**<br>
+`/albums?ids={album_ids}`<br>
 This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
 
 ## Tracks
 ### GET List of Arbitrary Tracks
-**/tracks**<br>
+`/tracks`<br>
 This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
 
 ### GET Specific Track(s)
-**/tracks?ids={track_ids}**<br>
+`/tracks?ids={track_ids}`<br>
 This GET request will return an array of tracks. The tracks are determined by the ids provided, where {track_ids} is a comma separated list of tracks.
