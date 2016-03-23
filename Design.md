@@ -2,6 +2,7 @@
 sweetmusic.apiary.io
 
 ## Static Content
+
 For Part 1 static content was required since the back-end and database were not yet required.  
 
 Each request is a simple GET that will respond with exact content for specific (hard-coded) id's from Spotify.
@@ -33,10 +34,24 @@ The Tracks are:
 * Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
 
 ## Artists
-### GET Artists
+### GET List of Arbitrary Artists
 **/artists**<br>
-This GET request will return an array of artists with their information (for sorting). The use case would be to generate enough artists to display on the table for at *least* one page.
+This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
+
+### GET Specific Artist(s)
+**/artists/ids={artist_ids}**
+This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
 
 ## Albums
+### GET List of Arbitrary Albums
+**/albums**<br>
+This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
+
+### GET Specific Album(s)
+**/albums/ids={album_ids}**<br>
+This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
 
 ## Tracks
+### GET List of Arbitrary Tracks
+**/tracks**<br>
+This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
