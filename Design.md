@@ -1,9 +1,20 @@
 #RESTful API
+sweetmusic.apiary.io
 
 ## Static Content
 
-### Pull Artists from Spotify
+### GET Artists from Spotify
+**/get_artists**<br>
+This GET requests three specific artists from Spotify's Web API to use for Part 1's static content requirement
 
-### Pull Albums from Spotify
+### GET Albums from Spotify
+**/get_albums**<br>
+This GET requests three specific albums from Spotify's Web API to use for Part 1's static content requirement
 
-### Pull Tracks from Spotify
+### GET Tracks from Spotify
+
+## Artists
+
+## Albums
+
+## Tracks
