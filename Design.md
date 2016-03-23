@@ -10,13 +10,17 @@ This means that while this content is "static" it will reflect up to date inform
 **/get_artists**<br>
 This GET requests three specific artists from Spotify's Web API to use for Part 1's static content requirement.
 The Artists are:
-* Chet Faker - {2Q0MyH5YMI5HPQjFjlq5g3}
-* Atlas Bound - {6107PIkQDuEUcdpZqSzQsu}
-* Jack Ü - {1HxJeLhIuegM3KgvPn8sTa}
+* Chet Faker - **2Q0MyH5YMI5HPQjFjlq5g3**
+* Atlas Bound - **6107PIkQDuEUcdpZqSzQsu**
+* Jack Ü - **1HxJeLhIuegM3KgvPn8sTa**
 
 ### GET Albums from Spotify
 **/get_albums**<br>
 This GET requests three specific albums from Spotify's Web API to use for Part 1's static content requirement.
+The Albums are:
+* 1998 Melbourne Edition - **11wzEOXFI1wgBHxKcsbacJ**
+* Lullaby - **3vNsiDEAnZRleKelEgdet1**
+* Skrillex and Diplo present Jack Ü - **6bfkwBrGYKJFk6Z4QVyjxd**
 
 ### GET Tracks from Spotify
 **/get_tracks**<br>
