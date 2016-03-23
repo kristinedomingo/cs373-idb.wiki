@@ -2,6 +2,8 @@
 sweetmusic.apiary.io
 
 ## Static Content
+These requests are specifically used for the static content required for Part 1.
+Test
 
 ### GET Artists from Spotify
 **/get_artists**<br>
