@@ -34,6 +34,11 @@ The Tracks are:
 * Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
 
 ## Artists
+The routes related to Artists were not required for Part 1. These routes are mock ups for the next Parts in the project. In General the routes related to Artists will cover two functions:
+
+1.  Provide a List of Arbitrary Artists
+2.  Provide Specific Artists
+
 ### GET List of Arbitrary Artists
 `/artists`<br>
 This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
@@ -43,6 +48,8 @@ This GET request will return an array of artists with their information. The use
 This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
 
 ## Albums
+1. Provide a List of Arbitrary Albums
+2. Provide Specific Albums
 ### GET List of Arbitrary Albums
 `/albums`<br>
 This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
@@ -52,6 +59,8 @@ This GET request will return an array of albums with their information. The use 
 This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
 
 ## Tracks
+1.  Provide a List of Arbitrary Tracks
+2.  Provide Specific Tracks
 ### GET List of Arbitrary Tracks
 `/tracks`<br>
 This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
