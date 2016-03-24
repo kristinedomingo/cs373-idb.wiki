@@ -10,6 +10,17 @@ AngularJS's routing system appends a `\#\` symbol to the url and that hash is th
         function($routeProvider){
            //config routes}]);
 
+     when('/artists', {
+            templateUrl : '/partials/artists.html',
+            controller : 'ArtistTableCtrl',
+         }).
+
+
+     when('/artists/:artistID', {
+            templateUrl : '/partials/artist-details.html',
+            controller : 'ArtistDetailsCtrl',
+         }).
+
 #### Displaying Data Dynamically
 AngularJS is used in almost every page of the website to display information dynamically. For example,
 on the ["About"](http://sweetmusic.me/#/about) page of the website, there exists an a `<div>` with
