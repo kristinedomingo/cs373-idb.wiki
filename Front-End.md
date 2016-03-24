@@ -1,7 +1,16 @@
 ## AngularJS
 
+#### Angular Introduction
+
 #### Routing
-Text
+We chose to forgo Flask's routing system for the AngularJS Client-Side routing system. We did this because AngularJS provided more flexibility and utility, but most importantly it allowed us to better utilize MVVM architecture. 
+
+AngularJS's routing system appends a `\#\` symbol to the url and that hash is the root of the routing system. All routes derive from this base. 
+
+`sweetMusicApp
+.config(['$routeProvider',
+    function($routeProvider){
+       //config routes}]);`
 
 #### Displaying Data Dynamically
 AngularJS is used in almost every page of the website to display information dynamically. For example,
