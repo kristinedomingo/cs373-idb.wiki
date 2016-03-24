@@ -1,6 +1,7 @@
 ## Front End
 * [Bootstrap](http://getbootstrap.com/) - An HTML, CSS, and JavaScript framework used heavily to design
-and style all of the pages of the site.
+and style all of the pages of the site. It's [grid system](http://getbootstrap.com/css/#grid) was used
+to make the website mobile-responsive.
 * [AngularJS](https://angularjs.org/) - A Javascript framework that handles the dynamic views and
 routing of the web application.
 
