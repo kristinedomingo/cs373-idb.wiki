@@ -1,5 +1,6 @@
-![](http://yuml.me/862929bf)
 # UML
+![](http://yuml.me/862929bf)
+
 [UML](https://github.com/kristinedomingo/cs373-idb/blob/master/UML.pdf)
 
 The data model uses three pillars of information:
