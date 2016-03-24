@@ -14,28 +14,28 @@ Three pillars of information:
 
 ## Attributes of the Models
 ### Artist
-*  *name:* It give a string of the name of the Artist
-*  *num_albums:* Returns an Integer of the number of Albums that specific Artist has made 
-*  *recent_album:* Returns a String of the current album that Artist has release
-*  *top_tracks:* Returns a String of the number one hit track the artist has.
-*  *popularity:* Returns an Integer of the awesomeness of the Artist based on Spotify ranking
-*  *spotify_uri:* Returns a String of the Spotify Uri that can be use to get more information about the Artist of the Spotify API
-*  *spotify_id:* Returns a String id of the Spotify Id which is used to connect and route the front-page
+*  **name:** It give a string of the name of the Artist
+*  **num_albums:** Returns an Integer of the number of Albums that specific Artist has made 
+*  **recent_album:** Returns a String of the current album that Artist has release
+*  **top_tracks:** Returns a String of the number one hit track the artist has.
+*  **popularity:** Returns an Integer of the awesomeness of the Artist based on Spotify ranking
+*  **spotify_uri:** Returns a String of the Spotify Uri that can be use to get more information about the Artist of the Spotify API
+*  **spotify_id:** Returns a String id of the Spotify Id which is used to connect and route the front-page
 
 ### Album
-*  *name:* A string name of the Album
-*  *date:* A date object of the date created by Album
-*  *length:* An Integer of the length of the Album usually in milliseconds
-*  *num_tracks:* An integer that shows the number of Tracks in the Album
-*  *artists:* A String identifying who wrote the Album
-*  *spotify_uri:* A String of the Spotify Uri that can be use to get more information about the Album of the Spotify API
-*  *spotify_id:* Returns a String id of the Spotify Id which is used to connect and route the front-page
+*  **name:** A string name of the Album
+*  **date:** A date object of the date created by Album
+*  **length:** An Integer of the length of the Album usually in milliseconds
+*  **num_tracks:** An integer that shows the number of Tracks in the Album
+*  **artists:** A String identifying who wrote the Album
+*  **spotify_uri:** A String of the Spotify Uri that can be use to get more information about the Album of the Spotify API
+*  **spotify_id:** Returns a String id of the Spotify Id which is used to connect and route the front-page
 
 ### Track
-*  *title:* A String The name of the Track
-*  *artist_name:* A String of the Artist who wrote the Track
-*  *release_date:* A Date-object that give the Date of the creation of the Track
-*  *album:* A String of the Album the Track is in
-*  *duration:* An Integer of how long the song is in milliseconds
-*  *spotify_uri:* A String of the Spotify Uri that can be use to get more information about the Track of the Spotify API
-*  *spotify_id:* Returns a String id of the Spotify Id which is used to connect and route the front-page
+*  **title:** A String The name of the Track
+*  **artist_name:** A String of the Artist who wrote the Track
+*  **release_date:** A Date-object that give the Date of the creation of the Track
+*  **album:** A String of the Album the Track is in
+*  **duration:** An Integer of how long the song is in milliseconds
+*  **spotify_uri:** A String of the Spotify Uri that can be use to get more information about the Track of the Spotify API
+*  **spotify_id:** Returns a String id of the Spotify Id which is used to connect and route the front-page
