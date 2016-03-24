@@ -4,7 +4,7 @@ and style all of the pages of the site.
 * [AngularJS](https://angularjs.org/) - A Javascript framework that handles the dynamic views and
 routing of the web application.
 
-## Back Enda
+## Back End
 * [Flask](http://flask.pocoo.org/) - A Python web framework that powers the web application.
 * [SQLAlchemy](http://www.sqlalchemy.org/) - A Python SQL toolkit. Not actually utilized in this phase, but
 [models.py](https://github.com/kristinedomingo/cs373-idb/blob/master/models.py) was written as if it was.
