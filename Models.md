@@ -8,9 +8,9 @@ This is the model section. This section describes the models use for the databas
 
 Three pillars of information:
 
-1.  Artist: Contains information about the Artist: name, number of albums, recent album, etc
-2.  Album: Contains information about the Album: name, date it was released, etc
-3.  Track: Contains information about the Album: title, artist name, etc
+1.  **Artist:** Contains information about the Artist: name, number of albums, recent album, etc
+2.  **Album:** Contains information about the Album: name, date it was released, etc
+3.  **Track:** Contains information about the Track: title, artist name, etc
 
 ## Attributes of the Models
 ### Artist
