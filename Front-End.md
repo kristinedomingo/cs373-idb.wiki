@@ -14,7 +14,7 @@ After defining your app in app.js you must set up the config property of the app
         function($routeProvider){
            //config routes}]);
 
-When the user navigates to <someDomain>.com/#/artists the angular framework renders the artist.html in the 
+When the user navigates to someDomain.com/#/artists the angular framework renders the artist.html in the 
 ng-view element that was specified in the index.html and invokes the designated controller.
 
      when('/artists', {
@@ -23,12 +23,15 @@ ng-view element that was specified in the index.html and invokes the designated 
          }).
 
 One of the nice features of angular is that you can specify parameterized items in the url by using the `:<name>` syntax. On routing to that URL the designated controller can make use of this parameter to make ajax calls based on the artistID in this example to grab data. 
-Example URL: <someDomain>.com/#/artists/2Q0MyH5YMI5HPQjFjlq5g3 
+Example URL: 
+someDomain.com/#/artists/2Q0MyH5YMI5HPQjFjlq5g3 
 
      when('/artists/:artistID', {
             templateUrl : '/partials/artist-details.html',
             controller : 'ArtistDetailsCtrl',
          }).
+
+In the controller inside controller.js, after adding the $routeParams dependency you can pull the parameter specified in `/:artistID` by invoke `$routeParams.artistID` (in this example) which returns what was specified in the URL (in this example 2Q0MyH5YMI5HPQjFjlq5g3)
 
 #### Displaying Data Dynamically
 AngularJS is used in almost every page of the website to display information dynamically. For example,
