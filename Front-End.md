@@ -1,5 +1,8 @@
 ## AngularJS
+#### Routing
 Text
+
+#### Dynamic Views
 
 ## Bootstrap
 [Bootstrap](http://getbootstrap.com/) is an HTML, CSS, and Javascript framework that is used in
