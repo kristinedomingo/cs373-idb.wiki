@@ -17,10 +17,10 @@ We at SWEet Music are here to simplify this process by consolidating all the inf
 
 ##Use Case for Developers
 
-SWEet Music's philosophy towards development is no-frills. As we scoured the web searching for content on different artist, we realized that there was **a lot** of information that was not relevant to us as developers nor to our clients. 
+SWEet Music's philosophy towards development is no-frills. As we scoured the web searching for content on different artists, we realized that there was **a lot** of information that was not relevant to us as developers nor to our clients. 
 
 ####Our solution 
-Combine data from some of the best music data sources on the web (Spotify, EchoNest, etc.) and to provide endpoints that sum up the information that we designated as valuable for clients and developers. Additionally, we remained flexible in keeping some information that is important (ie spotify uri) for making api calls to some of the aforementioned data sources. 
+Combine data from some of the best music data sources on the web (Spotify, EchoNest, etc.) and to provide endpoints that sum up the information that we deemed valuable for clients and developers. Additionally, we remained flexible in keeping some information that is important (ie spotify uri) for making api calls to some of the aforementioned data sources. 
 
 Ultimately, we believe by taming down the vast amount of music data available while keeping unique identifiers from other data sources that we become not only a one-stop-shop for clients but also for developers looking to utilize all types of data on music.
 
