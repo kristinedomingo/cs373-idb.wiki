@@ -16,6 +16,8 @@ Kristine Domingo |
 Daniel Abrego |
 [https://github.com/dabrego22](https://github.com/dabrego22)
 
-Ragan Behrens
+Ragan Behrens | 
+[https://github.com/raganbehrens](https://github.com/raganbehrens)
 
-Jorge Munoz
+Jorge Munoz |
+[https://github.com/jorgmuno](https://github.com/jorgmuno)
