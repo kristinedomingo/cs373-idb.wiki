@@ -3,19 +3,23 @@
 
 [UML](https://github.com/kristinedomingo/cs373-idb/blob/master/UML.pdf)
 
-The data model uses three pillars of information:
+##Synopsis
+This is the model section. This section describes the models use for the database on SWEetMusic. There is three models on the Unified Modeling Language(UML) which are Artist, Album, Track. The UML has 2 many to many relationship and one to many relationship. The first many to many relationship is between Artist and Albums because an Album can be release by many Artist and Artist can release many Albums. The second many to many relationship is between Artist and Tracks because an Artist can sing many Tracks and Tracks can be song by many Artist. The last relationship would be the one to many relationship between Album and Tracks because an Album could contain many Tracks but a Track could only be in one Album.
 
-1.  Artist
+Three pillars of information:
+
+1.  Artist: Stores name, number of albums, recent album
 2.  Album
 3.  Track
 
-## Properties of the Models
+## Attributes of the Models
 ### Artist
 *  name: It give a string of the name of the Artist
 *  num_albums: Returns an Integer of the number of Albums that specific Artist has made 
 *  recent_album: Returns a String of the current album that Artist has release
 *  top_tracks: Return a String of the number one hit track the artist has.
 *  popularity: Return an Integer of the awesomeness of the Artist based on Spotify ranking
+*  spotify_uri:
 
 ### Album
 *  name: A string name of the Album
