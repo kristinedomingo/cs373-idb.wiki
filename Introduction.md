@@ -13,9 +13,10 @@ Imagine that you are out in the city during SXSW and you have just attended a im
 
 Maybe you check Spotify to hear some more of his or her work and then check out the artist's website for news and information on a tour schedule. This quickly devolves into a string of searches to find the information that is now highly precious to you. 
 
- 
+We at SWEet Music are here to simplify this process by consolidating all the information that you could want to know about your new found favorite artist, favorite jams from when you were young, and everything in between! We do this by bringing together rich content from across the web into one place to be your one-stop-shop for everything music.
 
 ##Use Case for Developers
 
+SWEet Music's philosophy towards development is no-frills. As we scoured the web searching for content on different artist, we realized that there was ALOT of information that was not relevant to us as developers nor to our clients. 
 
 
