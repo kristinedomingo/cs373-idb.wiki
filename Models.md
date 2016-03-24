@@ -1,5 +1,5 @@
 # UML
-![](http://yuml.me/862929bf)
+![](http://yuml.me/5856c5e9)
 
 [UML](https://github.com/kristinedomingo/cs373-idb/blob/master/UML.pdf)
 
