@@ -7,9 +7,11 @@ Enter SWEet Music, a service that combines some of the most content rich applica
 ##Use Case for Clients
 Imagine that you are out in the city during SXSW and you have just attended a impromptu show by an artist that one of your friends had suggested. You loved the atmosphere, the venue, and most importantly the music. 
 
-![](http://www.trbimg.com/img-550f9174/turbine/la-et-ms-sxsw-music-wrap-20150323)
+![](http://cdn3.thr.com/sites/default/files/imagecache/scale_crop_768_433/2012/03/daniel_johnston.jpg)
 
-Where do you go to find out more about the artist's work, bio, or upcoming events? Maybe you check Spotify to hear some more of his or her work and then check out the artist's website for news and information on a tour schedule. This quickly devolves into a string of searches to find the information that is now highly precious to you. 
+**Where do you go to find out more about the artist's work, bio, or upcoming events?** 
+
+Maybe you check Spotify to hear some more of his or her work and then check out the artist's website for news and information on a tour schedule. This quickly devolves into a string of searches to find the information that is now highly precious to you. 
 
  
 
