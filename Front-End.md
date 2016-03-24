@@ -1,6 +1,4 @@
-``## AngularJS
-
-#### Angular Introduction
+## AngularJS
 
 #### Routing
 We chose to forgo Flask's routing system for the AngularJS Client-Side routing system. We did this because AngularJS provided more flexibility and utility, but most importantly it allowed us to better utilize MVVM architecture. 
