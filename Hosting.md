@@ -51,4 +51,37 @@ be configured to the application. [Sweetmusic.me](http://sweetmusic.me) uses
 ## Automating the Build, Push, and Deploy Process
 To avoid having to repeat all of the steps above every time [sweetmusic.me](http://sweetmusic.me)
 had to be updated, the [makefile](https://github.com/kristinedomingo/cs373-idb/blob/dev/makefile)
-for this project condenses all of the steps into the commands `make docker-build` and `make docker-push`. 
+for this project condenses all of the steps into the commands `make docker-build` and `make docker-push`. The relevant parts of the makefile are shown below:
+~~~
+    IMAGE_NAME_APP := sweetmusic_app
+    IMAGE_NAME_LB := sweetmusic_lb
+    DOCKER_HUB_USERNAME := swetifygroupmembers
+
+    docker-build:
+        @if [ -z "$$CONTINUE" ]; then \
+            read -r -p "Have you sourced the docker.env file for our Carina cluster? (y/n): " CONTINUE; \
+        fi ; \
+        [ $$CONTINUE = "y" ] || [ $$CONTINUE = "Y" ] || (echo "Exiting."; exit 1;)
+        @echo "Building the images..."
+        docker login
+
+        docker build -t ${DOCKER_HUB_USERNAME}/${IMAGE_NAME_APP} app
+        docker push ${DOCKER_HUB_USERNAME}/${IMAGE_NAME_APP}
+
+        docker build -t ${DOCKER_HUB_USERNAME}/${IMAGE_NAME_LB} lb
+        docker push ${DOCKER_HUB_USERNAME}/${IMAGE_NAME_LB}
+
+    docker-push:
+         docker-compose --file docker-compose-prod.yml up -d
+~~~
+
+## Troubleshooting
+An `unable to find a port with node 80 available` error might occur when trying to push to the Carina cluster.
+This happens when there is an image from a Docker Hub repository is already on the cluster, and
+`docker-push` is trying to push an image from a *different* Docker Hub repository. To remove images from
+the cluster:
+
+1. Run `docker-compose ps -a` to see a list of images on the cluster.
+2. Run `docker rm {ID}` for each image to be removed, where `{ID}` is the image ID (reference the output
+from above).
+3. Run `docker-push` again to push the images.
