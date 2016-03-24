@@ -1,4 +1,4 @@
-## AngularJS
+``## AngularJS
 
 #### Angular Introduction
 
@@ -7,10 +7,10 @@ We chose to forgo Flask's routing system for the AngularJS Client-Side routing s
 
 AngularJS's routing system appends a `\#\` symbol to the url and that hash is the root of the routing system. All routes derive from this base. 
 
-`sweetMusicApp
-.config(['$routeProvider',
-    function($routeProvider){
-       //config routes}]);`
+    sweetMusicApp
+    .config(['$routeProvider',
+        function($routeProvider){
+           //config routes}]);
 
 #### Displaying Data Dynamically
 AngularJS is used in almost every page of the website to display information dynamically. For example,
