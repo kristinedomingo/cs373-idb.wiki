@@ -9,12 +9,13 @@ AngularJS's routing system appends a `\#\` symbol to the url and that hash is th
     .config(['$routeProvider',
         function($routeProvider){
            //config routes}]);
+asdasd
 
      when('/artists', {
             templateUrl : '/partials/artists.html',
             controller : 'ArtistTableCtrl',
          }).
-
+asdasd
 
      when('/artists/:artistID', {
             templateUrl : '/partials/artist-details.html',
