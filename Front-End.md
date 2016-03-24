@@ -1,7 +1,7 @@
 ## AngularJS
 
 #### Routing
-We chose to forgo Flask's routing system for the AngularJS Client-Side routing system. We did this because AngularJS provided more flexibility and utility, but most importantly it allowed us to better utilize [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architecture. 
+We chose to forgo Flask's routing system for the AngularJS Client-Side routing system. We did this because AngularJS provided more flexibility and utility, but most importantly it allowed us to better utilize [MVVM](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel) architecture that AngularJS supplies. 
 
 AngularJS's routing system appends a `/#/` symbol to the url and that hash is the root of the routing system. All routes derive from this base. Below is an example configuration of routing with angular.
 
@@ -31,7 +31,7 @@ someDomain.com/#/artists/2Q0MyH5YMI5HPQjFjlq5g3
             controller : 'ArtistDetailsCtrl',
          }).
 
-In the controller inside controller.js, after adding the $routeParams dependency you can pull the parameter specified in `/:artistID` by invoke `$routeParams.artistID` (in this example) which returns what was specified in the URL (in this example 2Q0MyH5YMI5HPQjFjlq5g3)
+In the controller inside controller.js, after adding the $routeParams dependency within the controller you can pull the parameter specified in `/:artistID` by invoking `$routeParams.artistID` (in this example), which returns what was specified in the URL (in this example 2Q0MyH5YMI5HPQjFjlq5g3).
 
 #### Displaying Data Dynamically
 AngularJS is used in almost every page of the website to display information dynamically. For example,
