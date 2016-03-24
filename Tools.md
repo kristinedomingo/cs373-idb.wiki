@@ -4,7 +4,7 @@ and style all of the pages of the site. It's [grid system](http://getbootstrap.c
 to make the website mobile-responsive.
 * [AngularJS](https://angularjs.org/) - A Javascript framework that handles the dynamic views and
 routing of the web application.
-* [AngularCSS](https://github.com/castillo-io/angular-css) - An Angular/Javascript library that listens on routes for change events and inserts the appropriate css
+* [AngularCSS](https://github.com/castillo-io/angular-css) - An Angular/Javascript library that listens on routes for change events and inserts the appropriate css.
 
 ## Back End
 * [Flask](http://flask.pocoo.org/) - A Python web framework that powers the web application.
