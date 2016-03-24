@@ -8,7 +8,8 @@ The data model uses three pillars of information:
 1.  Artist
 2.  Album
 3.  Track
-# Properties of the Models
+
+## Properties of the Models
 ### Artist
 *  name: It give a string of the name of the Artist
 *  num_albums: Returns an Integer of the number of Albums that specific Artist has made 
