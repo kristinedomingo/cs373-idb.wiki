@@ -6,6 +6,7 @@ We chose to forgo Flask's routing system for the AngularJS Client-Side routing s
 AngularJS's routing system appends a `/#/` symbol to the url and that hash is the root of the routing system. All routes derive from this base. Below is an example configuration of routing with angular.
 
 After defining your app in app.js you must set up the config property of the app with the `$routeProvider` dependency.
+
     var sweetMusicApp = angular.module('sweetMusicApp', []);
     ...
     sweetMusicApp
