@@ -11,6 +11,3 @@ a JSON format.
 Then, on the client side, an AngularJS service `getArtists` used `$http.get('/get_artists')` to retrieve
 the JSON information. Calling the API in this manner made certain things like sorting the model tables
 very simple and easy. 
-
-## SQLAlchemy
-Text
