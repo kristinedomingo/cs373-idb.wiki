@@ -3,19 +3,26 @@
 #### Routing
 We chose to forgo Flask's routing system for the AngularJS Client-Side routing system. We did this because AngularJS provided more flexibility and utility, but most importantly it allowed us to better utilize MVVM architecture. 
 
-AngularJS's routing system appends a `\#\` symbol to the url and that hash is the root of the routing system. All routes derive from this base. 
+AngularJS's routing system appends a `/#/` symbol to the url and that hash is the root of the routing system. All routes derive from this base. Below is an example configuration of routing with angular.
 
+After defining your app in app.js you must set up the config property of the app with the `$routeProvider` dependency.
+    var sweetMusicApp = angular.module('sweetMusicApp', []);
+    ...
     sweetMusicApp
     .config(['$routeProvider',
         function($routeProvider){
            //config routes}]);
-asdasd
+
+When the user navigates to www.<someDomain>.com/#/artists the angular framework renders the artist.html in the 
+ng-view element that was specified in the index.html and invokes the designated controller.
 
      when('/artists', {
             templateUrl : '/partials/artists.html',
             controller : 'ArtistTableCtrl',
          }).
-asdasd
+
+One of the nice features of angular is that you can specify parameterized items in the url by using the `:<name>` syntax. On routing to that URL the designated controller can make use of this parameter to make ajax calls based on the artistID in this example to grab data. 
+Example URL: www.<someDomain>.com/#/artists/2Q0MyH5YMI5HPQjFjlq5g3 
 
      when('/artists/:artistID', {
             templateUrl : '/partials/artist-details.html',
