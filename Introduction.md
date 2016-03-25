@@ -11,9 +11,9 @@ Imagine that you are out in the city during [SXSW](http://www.sxsw.com/) and you
 
 **Where do you go to find out more about the artist's work, bio, or upcoming events?** 
 
-Maybe you check Spotify to hear some more of his or her work and then check out the artist's website for news and information on a tour schedule. This quickly digresses into a string of searches to find the information that is now highly precious to you. 
+Maybe you check Spotify to hear his or her work and then check the artist's website for news, information, or tour schedule. This quickly digresses into a string of searches to find information that is now precious to you. 
 
-We at SWEet Music are here to simplify this process by consolidating all the information that you could want to know about your new found favorite artist, favorite jams from when you were young, and everything in between! We do this by bringing together rich content from across the web into one place to be your one-stop-shop for everything music.
+We at SWEet Music are here to simplify this process by consolidating all the information that you could ever want to know about your new-found favorite artist, favorite jams from your childhood, to everything in between! We accomplish this by bringing together rich content into single place to be your one-stop-shop for everything music.
 
 ##Use Case for Developers
 
