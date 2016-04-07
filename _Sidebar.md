@@ -6,6 +6,7 @@ SWEet Music
 - [[Design]]
 - [[Front-End]]
 - [[Back-End]]
+- [[Database]]
 - [[Tools]]
 - [[Hosting]]
 - [[Models]]
