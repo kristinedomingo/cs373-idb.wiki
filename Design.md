@@ -1,5 +1,5 @@
 #RESTful API
-http://sweetmusic.apiary.io
+http://docs.sweetmusic.apiary.io
 
 ## Artists
 The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
