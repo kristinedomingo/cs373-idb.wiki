@@ -11,9 +11,16 @@ The routes below are for getting information regarding Artists. Ideally the arti
 `/artists/{page_num}?psize={psize}`<br>
 This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
 
+#### Parameters
+- **page_num** *(number, required)* - used as an offset to query by page
+- **psize** *(number, optional)* - used to specify the size of the list
+
 ### GET Specific Artist(s)
 `/artists?ids={artist_ids}`<br>
 This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
+
+#### Parameters
+- **artist_ids** *(string, required)* - comma separated list of spotify ids
 
 ## Albums   
 The routes below are for getting information regarding Albums. Ideally the album specific API would be able to do two things:
@@ -22,12 +29,19 @@ The routes below are for getting information regarding Albums. Ideally the album
 2. Provide Specific Albums
 
 ### GET List of Arbitrary Albums
-`/albums`<br>
+`/albums/{page_num}?psize={psize}`<br>
 This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
+
+#### Parameters
+- **page_num** *(number, required)* - used as an offset to query by page
+- **psize** *(number, optional)* - used to specify the size of the list
 
 ### GET Specific Album(s)
 `/albums?ids={album_ids}`<br>
 This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
+
+#### Parameters
+- **album_ids** *(string, required)* - comma separated list of spotify ids
 
 ## Tracks   
 The routes below are for getting information regarding Tracks. Ideally the track specific API would be able to do two things:
@@ -36,12 +50,19 @@ The routes below are for getting information regarding Tracks. Ideally the track
 2.  Provide Specific Tracks
 
 ### GET List of Arbitrary Tracks
-`/tracks`<br>
+`/tracks/{page_num}?ids={track_ids}`<br>
 This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
+
+#### Parameters
+- **page_num** *(number, required)* - used as an offset to query by page
+- **psize** *(number, optional)* - used to specify the size of the list
 
 ### GET Specific Track(s)
 `/tracks?ids={track_ids}`<br>
 This GET request will return an array of tracks. The tracks are determined by the ids provided, where {track_ids} is a comma separated list of tracks.
+
+#### Parameters
+- **track_ids** *(string, required)* - comma separated list of spotify ids
 
 ## Static Content
 **DEPRECATED**<br>
