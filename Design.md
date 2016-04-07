@@ -1,8 +1,50 @@
 #RESTful API
 http://sweetmusic.apiary.io
 
-## Static Content
+## Artists
+The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
 
+1.  Provide a List of Arbitrary Artists
+2.  Provide Specific Artists
+
+### GET List of Arbitrary Artists
+`/artists/{page_num}?psize={psize}`<br>
+This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
+
+### GET Specific Artist(s)
+`/artists?ids={artist_ids}`<br>
+This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
+
+## Albums   
+The routes below are for getting information regarding Albums. Ideally the album specific API would be able to do two things:
+
+1. Provide a List of Arbitrary Albums
+2. Provide Specific Albums
+
+### GET List of Arbitrary Albums
+`/albums`<br>
+This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
+
+### GET Specific Album(s)
+`/albums?ids={album_ids}`<br>
+This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
+
+## Tracks   
+The routes below are for getting information regarding Tracks. Ideally the track specific API would be able to do two things:
+
+1.  Provide a List of Arbitrary Tracks
+2.  Provide Specific Tracks
+
+### GET List of Arbitrary Tracks
+`/tracks`<br>
+This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
+
+### GET Specific Track(s)
+`/tracks?ids={track_ids}`<br>
+This GET request will return an array of tracks. The tracks are determined by the ids provided, where {track_ids} is a comma separated list of tracks.
+
+## Static Content
+**DEPRECATED**<br>
 For Part 1 static content was required since the back-end and database were not yet required.  
 
 Each request is a simple GET that will respond with exact content for specific (hard-coded) id's from Spotify.
@@ -32,48 +74,3 @@ The Tracks are:
 * Drop the Game - **4KtrE35pTuqwNc22QP58RT**
 * Landed on Mars - **6SXRLE3kFht3wi0glxDueW**
 * Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
-
-## Artists
-**MOCK UP - routes are not implemented yet**   
-The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
-
-1.  Provide a List of Arbitrary Artists
-2.  Provide Specific Artists
-
-### GET List of Arbitrary Artists
-`/artists`<br>
-This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
-
-### GET Specific Artist(s)
-`/artists?ids={artist_ids}`<br>
-This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
-
-## Albums
-**MOCK UP - routes are not implemented yet**   
-The routes below are for getting information regarding Albums. Ideally the album specific API would be able to do two things:
-
-1. Provide a List of Arbitrary Albums
-2. Provide Specific Albums
-
-### GET List of Arbitrary Albums
-`/albums`<br>
-This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
-
-### GET Specific Album(s)
-`/albums?ids={album_ids}`<br>
-This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
-
-## Tracks
-**MOCK UP - routes are not implemented yet**   
-The routes below are for getting information regarding Tracks. Ideally the track specific API would be able to do two things:
-
-1.  Provide a List of Arbitrary Tracks
-2.  Provide Specific Tracks
-
-### GET List of Arbitrary Tracks
-`/tracks`<br>
-This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
-
-### GET Specific Track(s)
-`/tracks?ids={track_ids}`<br>
-This GET request will return an array of tracks. The tracks are determined by the ids provided, where {track_ids} is a comma separated list of tracks.
