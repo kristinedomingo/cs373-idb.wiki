@@ -5,6 +5,9 @@ to make the website mobile-responsive.
 * [AngularJS](https://angularjs.org/) - A Javascript framework that handles the dynamic views and
 routing of the web application.
 * [AngularCSS](https://github.com/castillo-io/angular-css) - An Angular/Javascript library that listens on routes for change events and inserts the appropriate css.
+* [UI Bootstrap](https://angular-ui.github.io/bootstrap/) - An Angular directive based on Bootstrap's markup
+and CSS. Written by the [AngularUI Team](http://angular-ui.github.io/), this directive adds a multitude of
+easy-to-use components, from pagination to date pickers.
 
 ## Back End
 * [Flask](http://flask.pocoo.org/) - A Python web framework that powers the web application.
