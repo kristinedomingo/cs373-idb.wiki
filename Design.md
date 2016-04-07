@@ -8,12 +8,14 @@ The routes below are for getting information regarding Artists. Ideally the arti
 2.  Provide Specific Artists
 
 ### GET List of Arbitrary Artists
-`/artists/{page_num}?psize={psize}`<br>
+`/artists/{page_num}?psize={psize}&sort={col_attr}&order={asc_desc}`<br>
 This GET request will return an array of artists with their information. The use case would be to generate enough artists to display on the Artists tab's table for at *least* one page.
 
 #### Parameters
 - **page_num** *(number, required)* - used as an offset to query by page
 - **psize** *(number, optional)* - used to specify the size of the list
+- **col_attr** *(string, optional)* - takes a specific column to sort the list of artists by
+- **asc_desc** *(string, optional)* - default ascending sort order, can set to descending with 'desc'
 
 ### GET Specific Artist(s)
 `/artists?ids={artist_ids}`<br>
@@ -29,12 +31,14 @@ The routes below are for getting information regarding Albums. Ideally the album
 2. Provide Specific Albums
 
 ### GET List of Arbitrary Albums
-`/albums/{page_num}?psize={psize}`<br>
+`/albums/{page_num}?psize={psize}&sort={col_attr}&order={asc_desc}`<br>
 This GET request will return an array of albums with their information. The use case would be to generate enough albums to display on the Album tab's table for at *least* one page.
 
 #### Parameters
 - **page_num** *(number, required)* - used as an offset to query by page
 - **psize** *(number, optional)* - used to specify the size of the list
+- **col_attr** *(string, optional)* - takes a specific column to sort the list of albums by
+- **asc_desc** *(string, optional)* - default ascending sort order, can set to descending with 'desc'
 
 ### GET Specific Album(s)
 `/albums?ids={album_ids}`<br>
@@ -50,12 +54,14 @@ The routes below are for getting information regarding Tracks. Ideally the track
 2.  Provide Specific Tracks
 
 ### GET List of Arbitrary Tracks
-`/tracks/{page_num}?ids={track_ids}`<br>
+`/tracks/{page_num}?psize={psize}&sort={col_attr}&order={asc_desc}`<br>
 This GET request will return an array of tracks with their information. The use case would be to generate enough tracks to display on the Tracks tab's table for at *least* one page.
 
 #### Parameters
 - **page_num** *(number, required)* - used as an offset to query by page
 - **psize** *(number, optional)* - used to specify the size of the list
+- **col_attr** *(string, optional)* - takes a specific column to sort the list of tracks by
+- **asc_desc** *(string, optional)* - default ascending sort order, can set to descending with 'desc'
 
 ### GET Specific Track(s)
 `/tracks?ids={track_ids}`<br>
