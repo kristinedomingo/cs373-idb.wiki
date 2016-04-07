@@ -54,3 +54,20 @@ heavily in order to not only organize the pages, but also make the website mobil
 
 Other components of the framework were used as well, particularly the
 [tables](http://getbootstrap.com/css/#tables) component, used to style the model table pages. 
+
+
+## UI Bootstrap
+[UI Bootstrap](https://angular-ui.github.io/bootstrap/) is an AngularJS directive written
+by the [AngularUI team](http://angular-ui.github.io/). It is based on Bootstrap's markup and CSS. For
+this project, it's purpose was to make pagination on the tables pages uncomplicated and easy to write.
+The code is very simple: in the html, the `uib-pagination` tag was added:
+
+    <uib-pagination
+        ng-model="pageNumber"
+        total-items="totalAlbums"
+        max-size="maxSize"
+        boundary-links="true"
+        ng-change="changePage()">
+    </uib-pagination>
+
+`pageNumber` is the current page number, `total-items` is the number of rows in the table, `max-size` is the number of pagination items to display, `boundary-links` is a toggle to display the "First" and "Last" buttons on the pagination list, and `ng-change` is the function to call when the page is changed. 
