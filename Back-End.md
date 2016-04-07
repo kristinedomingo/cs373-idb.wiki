@@ -11,3 +11,12 @@ a JSON format.
 Then, on the client side, an AngularJS service `getArtists` used `$http.get('/get_artists')` to retrieve
 the JSON information. Calling the API in this manner made certain things like sorting the model tables
 very simple and easy. 
+
+### Organization
+The back end groups routes into two separate categories. For each route category (artist, album, and track) you request either a selection of unspecified or arbitrary artists, albums or tracks based on certain parameters or you can request specifically the artists, albums or tracks you are interested in. 
+
+#### Non-specific requests
+Requests made in the format `/{artists,albums,tracks}/{page_num}?psize={psize}&sort={col_attr}&order={asc_desc}` allow a user make a request for looking for specific artists, albums or tracks. Instead the user can request a list of items, sorted by some attribute in descending or ascending order. 
+
+#### Specific requests
+Requests in the format `/{artists,albums,tracks}?ids={spotify_ids}` allow a user to make a request for specific artists, albums or tracks by including a comma separated string of spotify ids. 
