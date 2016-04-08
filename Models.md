@@ -21,6 +21,10 @@ Three pillars of information:
 *  **popularity:** Returns an Integer of the awesomeness of the Artist based on Spotify ranking
 *  **spotify_uri:** Returns a String of the Spotify Uri that can be use to get more information about the Artist of the Spotify API
 *  **spotify_id:** Returns a String id of the Spotify Id which is used to connect and route the front-page
+*  **col_img:** Returns String Url of the images in used in for each Artist
+*  **images** Returns String Url of the image used inside Artist Details page
+*  **href** Returns String in order to look up the Track or Artist easily
+
 
 ### Album
 *  **name:** A string name of the Album
@@ -30,12 +34,19 @@ Three pillars of information:
 *  **artists:** A String identifying who wrote the Album
 *  **spotify_uri:** A String of the Spotify Uri that can be use to get more information about the Album of the Spotify API
 *  **spotify_id:** Returns a String id of the Spotify Id which is used to connect and route the front-page
+*  **images** Returns String Url of the image used inside Artist Details page
+*  **col_img** Returns String Url of the images in used in for each Artist
+*  **href** Returns String in order to look up the Track or Artist or Album easily
 
 ### Track
 *  **title:** A String The name of the Track
 *  **artist_name:** A String of the Artist who wrote the Track
 *  **release_date:** A Date-object that give the Date of the creation of the Track
 *  **album:** A String of the Album the Track is in
+*  **album_cover_url** A String URL that has the Album image
 *  **duration:** An Integer of how long the song is in milliseconds
 *  **spotify_uri:** A String of the Spotify Uri that can be use to get more information about the Track of the Spotify API
 *  **spotify_id:** Returns a String id of the Spotify Id which is used to connect and route the front-page
+*  **col_img:** Returns String Url of the images in used in for each Track
+*  **h_ref:** Returns String in order to look up the Track or Artist or Album easily
+*  **album_id:** Returns a foreign key of the album_id returns null if it doesn't exist.
