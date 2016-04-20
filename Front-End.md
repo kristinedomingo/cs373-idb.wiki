@@ -46,6 +46,9 @@ This feature is used extensively in both the table pages and the details pages o
 information displayed in those pages come from an API request made on the back-end. AngularJS takes
 that information and inserts it into the code of the static HTML pages when they are loaded.
 
+#### Rendering Styling Dynamically
+FILL IN 
+
 
 ## Bootstrap
 [Bootstrap](http://getbootstrap.com/) is an HTML, CSS, and Javascript framework that is used in
