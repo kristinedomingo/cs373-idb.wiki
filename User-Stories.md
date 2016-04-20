@@ -39,9 +39,3 @@ In order to provide a better UI/UX experience we wanted to implement the search 
 Estimation: 14.5
 
 Our initial design utilized a gradient, and we wanted to have a more "flat" and modern look.
-
-
-
-
-
-ETC...
