@@ -2,20 +2,42 @@
 http://docs.sweetmusic.apiary.io
 
 ## Search
-The route for searching allows a user to search the database and even specify specific tables for a specific search term.
-You can even specify if you want results at the top that include all the terms first or if you want the 
+The route for searching allows a user to search the database and even specific tables for specific search terms.
+The resultant set will be in the form:<br><br>
+
+`{
+  "and": {...},
+  "or": {...}
+}`<br>
+
+- `and` - lists results that contain all the terms
+- `or`  - lists results that contain specific terms
+
+This allows the user to decide if having all the terms is important or if certain words should be ranked higher. If having both terms in the resulting set is important then the `and` dictionary returned will be useful. If you want to rank importance by term then the `or` dictionary returned will be useful.
 
 ### GET Searching ALL Tables
 `search/all?searchterms={terms}`
 
+#### Parameters
+- `searchterms` *(string, required)* - a string of the terms searched
+
 ### GET Searching Artist Table
 `search/artists?searchterms={terms}`
+
+#### Parameters
+- `searchterms` *(string, required)* - a string of the terms searched
 
 ### GET Searching Album Table
 `search/albums?searchterms={terms}`
 
+#### Parameters
+- `searchterms` *(string, required)* - a string of the terms searched
+
 ### GET Searching Track Table
 `search/tracks?searchterms={terms}`
+
+#### Parameters
+- `searchterms` *(string, required)* - a string of the terms searched
 
 ## Artists
 The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
