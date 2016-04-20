@@ -12,6 +12,12 @@ Estimation: 31.3
 
 Create a table-like interface in which to house the results of the search on the frontend. Display each of the model results in an organized way.
 
+#### Highlight Search Results
+
+Estimation: 81.6
+
+Make sure to highlight by marking up the search terms in the returned search results on the backend or having the front end insert the markup for highlighting.
+
 #### Case Insesitive Searching
 
 #### Connecting Frontend Search with Backend Index Searching
@@ -19,7 +25,7 @@ Create a table-like interface in which to house the results of the search on the
 #### Creating a Slide Deck and Visual Aid
 
 #### Loading Models Faster
-Estimation: 
+Estimation: 20.2
 
 We initially were doing client side sorting which was causing heavy loading times on our tables.
 Our idea is to switch the sorting to server side to speed up the process.
