@@ -16,28 +16,32 @@ The resultant set will be in the form:<br><br>
 This allows the user to decide if having all the terms is important or if certain words should be ranked higher. If having both terms in the resulting set is important then the `and` dictionary returned will be useful. If you want to rank importance by term then the `or` dictionary returned will be useful.
 
 ### GET Searching ALL Tables
-`search/all?searchterms={terms}`
+`search/all?searchterm={terms}`<br>
+The search/all will search for terms in each table. In the 'and' dictionary, there will be dictionaries for each individual table. In the 'or' dictionary, there will be separate dictionaries for each term and in those dictionaries will be separate dictionaries for each term with their results.
 
 #### Parameters
-- `searchterms` *(string, required)* - a string of the terms searched
+- `searchterm` *(string, required)* - a string of the terms searched
 
 ### GET Searching Artist Table
-`search/artists?searchterms={terms}`
+`search/artists?searchterm={terms}`<br>
+The search/artists will search for terms in the artist table only. The behavior will be similar to the all tables but the results will only include artists.
 
 #### Parameters
-- `searchterms` *(string, required)* - a string of the terms searched
+- `searchterm` *(string, required)* - a string of the terms searched
 
 ### GET Searching Album Table
-`search/albums?searchterms={terms}`
+`search/albums?searchterm={terms}`<br>
+The search/albums will search for terms in the album table only. The behavior will be similar to the all tables but the results will only include albums.
 
 #### Parameters
-- `searchterms` *(string, required)* - a string of the terms searched
+- `searchterm` *(string, required)* - a string of the terms searched
 
 ### GET Searching Track Table
-`search/tracks?searchterms={terms}`
+`search/tracks?searchterm={terms}`<br>
+The search/tracks will search for terms in the track table only. The behavior will be similar to the all tables but the results will only include tracks.
 
 #### Parameters
-- `searchterms` *(string, required)* - a string of the terms searched
+- `searchterm` *(string, required)* - a string of the terms searched
 
 ## Artists
 The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
