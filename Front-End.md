@@ -47,8 +47,19 @@ information displayed in those pages come from an API request made on the back-e
 that information and inserts it into the code of the static HTML pages when they are loaded.
 
 #### Rendering Styling Dynamically
-FILL IN 
+With dynamic content comes the need for dynamic styling. We utilized a 3rd party library called AngularCSS which selectively injects CSS styles based on the invoked route. Initially, we only utilized the dynamic css which led to an initially unstyled presentation that was unappealing. In order to rectify this issue, we created a base css file that would apply a certain amount of style to all pages thus creating a less jarring experience for the user. Below is some sample code that utilizes this dynamic styling when routing.
 
+    myTestApp.config(function($routeProvider){
+    
+        $routeProvider
+            .when('/test_page', {
+                templateUrl: 'index.html',
+                controller: 'testCtrl',
+                css: 'index.css'
+            })
+            .when(...)
+
+Please note that this code works only with Angular not Angular 2!
 
 ## Bootstrap
 [Bootstrap](http://getbootstrap.com/) is an HTML, CSS, and Javascript framework that is used in
