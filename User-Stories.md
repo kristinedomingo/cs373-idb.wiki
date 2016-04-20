@@ -1,12 +1,15 @@
 ## User Stories
 
 #### A Search
+
+Estimation: 69.3
 Create the simplest possible search. Make the search return results only containing every search term. Ignore 'ors' and 'ands' included.
 
-#### A Better Way to Search
-Estimation: 
 #### Design and Implement Search Result
-Estimation: 
+
+Estimation: 31.3
+Create a table-like interface in which to house the results of the search on the frontend. Display each of the model results in an organized way.
+
 #### Case Insesitive Searching
 
 #### Connecting Frontend Search with Backend Index Searching
