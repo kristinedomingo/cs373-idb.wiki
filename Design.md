@@ -107,6 +107,8 @@ The Artists are:
 * Atlas Bound - **6107PIkQDuEUcdpZqSzQsu**
 * Jack Ü - **1HxJeLhIuegM3KgvPn8sTa**
 
+**REPLACED BY** `/get_artists/{page_num}` **FOR STATIC CONTENT (TOP 20 ITEMS FROM DATABASE BASED ON PAGE)**
+
 ### GET Albums from Spotify
 `/get_albums`<br>
 This GET requests three specific albums from Spotify's Web API to use for Part 1's static content requirement.
@@ -115,6 +117,8 @@ The Albums are:
 * Lullaby - **3vNsiDEAnZRleKelEgdet1**
 * Skrillex and Diplo present Jack Ü - **6bfkwBrGYKJFk6Z4QVyjxd**
 
+**REPLACED BY** `/get_albums/{page_num}` **FOR STATIC CONTENT (TOP 20 ITEMS FROM DATABASE BASED ON PAGE)**
+
 ### GET Tracks from Spotify
 `/get_tracks`<br>
 This GET requests three specific tracks from Spotify's Web API to use for Part 1's static content requirement.
@@ -122,3 +126,5 @@ The Tracks are:
 * Drop the Game - **4KtrE35pTuqwNc22QP58RT**
 * Landed on Mars - **6SXRLE3kFht3wi0glxDueW**
 * Where are Ü Now (with Justin Bieber) - **66hayvUbTotekKU3H4ta1f**
+
+**REPLACED BY** `/get_tracks/{page_num}` **FOR STATIC CONTENT (TOP 20 ITEMS FROM DATABASE BASED ON PAGE)**
