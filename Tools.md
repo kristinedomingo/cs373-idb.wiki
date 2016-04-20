@@ -8,6 +8,9 @@ routing of the web application.
 * [UI Bootstrap](https://angular-ui.github.io/bootstrap/) - An Angular directive based on Bootstrap's markup
 and CSS. Written by the [AngularUI Team](http://angular-ui.github.io/), this directive adds a multitude of
 easy-to-use components, from pagination to date pickers.
+* [Angular Chart](http://jtblin.github.io/angular-chart.js/) - A set of native Angular directives for
+[Chart.js](http://www.chartjs.org/). These responsive graphs were used on the
+[ILDB](http://sweetmusic.me/#/ildb) page, to display information about legislators. 
 
 ## Back End
 * [Flask](http://flask.pocoo.org/) - A Python web framework that powers the web application.
