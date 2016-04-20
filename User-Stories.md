@@ -20,9 +20,21 @@ Make sure to highlight by marking up the search terms in the returned search res
 
 #### Case Insesitive Searching
 
+Estimation: 4
+
+Ensure that of the search query does not matter on our search implementation. Allow the user the freedom to search by whatever case to ensure a more optimal experience.
+
 #### Connecting Frontend Search with Backend Index Searching
 
+Estimation: 10.5
+
+Connect the front end search functionality with the back end database index searching with an appropriate route endpoint.
+
 #### Creating a Slide Deck and Visual Aid
+
+Estimation: 30.2
+
+Create a slide deck / visual to aid in organizing our presentation to the class with Prezi. 
 
 #### Loading Models Faster
 Estimation: 20.2
