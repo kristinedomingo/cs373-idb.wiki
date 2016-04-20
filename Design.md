@@ -1,6 +1,22 @@
 #RESTful API
 http://docs.sweetmusic.apiary.io
 
+## Search
+The route for searching allows a user to search the database and even specify specific tables for a specific search term.
+You can even specify if you want results at the top that include all the terms first or if you want the 
+
+### GET Searching ALL Tables
+`search/all?searchterms={terms}`
+
+### GET Searching Artist Table
+`search/artists?searchterms={terms}`
+
+### GET Searching Album Table
+`search/albums?searchterms={terms}`
+
+### GET Searching Track Table
+`search/tracks?searchterms={terms}`
+
 ## Artists
 The routes below are for getting information regarding Artists. Ideally the artist specific API would be able to do two things:
 
@@ -100,7 +116,7 @@ This means that while this content is "static" it will reflect up to date inform
 These specific routes are used for the lists used in the Artists, Albums and Tracks tabs.
 
 ### GET Artists from Spotify
-`/get_artists`<br>
+`/get_artists` **DEPRECATED**<br>
 This GET requests three specific artists from Spotify's Web API to use for Part 1's static content requirement.
 The Artists are:
 * Chet Faker - **2Q0MyH5YMI5HPQjFjlq5g3**
@@ -110,7 +126,7 @@ The Artists are:
 **REPLACED BY** `/get_artists/{page_num}` **FOR STATIC CONTENT (TOP 20 ITEMS FROM DATABASE BASED ON PAGE)**
 
 ### GET Albums from Spotify
-`/get_albums`<br>
+`/get_albums` **DEPRECATED**<br>
 This GET requests three specific albums from Spotify's Web API to use for Part 1's static content requirement.
 The Albums are:
 * 1998 Melbourne Edition - **11wzEOXFI1wgBHxKcsbacJ**
@@ -120,7 +136,7 @@ The Albums are:
 **REPLACED BY** `/get_albums/{page_num}` **FOR STATIC CONTENT (TOP 20 ITEMS FROM DATABASE BASED ON PAGE)**
 
 ### GET Tracks from Spotify
-`/get_tracks`<br>
+`/get_tracks` **DEPRECATED**<br>
 This GET requests three specific tracks from Spotify's Web API to use for Part 1's static content requirement.
 The Tracks are:
 * Drop the Game - **4KtrE35pTuqwNc22QP58RT**
