@@ -45,7 +45,7 @@ We initially were doing client side sorting which was causing heavy loading time
 Our idea is to switch the sorting to server side to speed up the process.
 
 #### Updating UI to Accommodate Search
-Estimation:31.25
+Estimation: 31.25
 
 Our UI initially did not account for a search bar in the nav.
 In order to provide a better UI/UX experience we wanted to implement the search bar within the nav. 
