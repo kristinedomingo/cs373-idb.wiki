@@ -5,11 +5,13 @@ Create the simplest possible search. Make the search return results only contain
 
 #### A Better Way to Search
 
+#### Design and Implement Search Result
+
 #### Loading Models Faster
 
 #### Updating UI to Accommodate Search
        
-#### Redesign and Revamping Design
+#### Revamping Design
 
 
 ETC...
