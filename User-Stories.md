@@ -1,6 +1,6 @@
 ## User Stories
 
-Our user stories were defined and estimated by using PlanITPoker. The site allows us to go through each user story and anonymously vote on the potential complexity of each one of the defined stories. We were then able to talk about why we assigned our designated scores and come to some conclusion on the actual estimation after the fact. The estimations presented below are the average from 0 to 100 of our cumulative score for each individual user story.
+Our user stories were defined and estimated by using PlanITPoker. The site allows us to go through each user story and anonymously vote on the potential complexity of each one of the defined stories. We were then able to talk about why we assigned our designated scores and come to some conclusion on the actual estimation after the fact. The estimations presented below are the average from 0 to 100 of our cumulative score for each individual user story. For more info on planITpoker please visit [http://www.planitpoker.com/](http://www.planitpoker.com/)
 
 #### A Search
 
