@@ -45,7 +45,7 @@ This GET request will return an array of artists with their information. The use
 This GET request will return an array of artists. The artists are determined by the ids provided, where {artist_ids} is a comma separated list of artists.
 
 #### Parameters
-- **artist_ids** *(string, required)* - comma separated list of spotify ids
+- `artist_ids` *(string, required)* - comma separated list of spotify ids
 
 ## Albums   
 The routes below are for getting information regarding Albums. Ideally the album specific API would be able to do two things:
@@ -75,7 +75,7 @@ This GET request will return an array of albums with their information. The use 
 This GET request will return an array of albums. The albums are determined by the ids provided, where {album_ids} is a comma separated list of albums.
 
 #### Parameters
-- **album_ids** *(string, required)* - comma separated list of spotify ids
+- `album_ids` *(string, required)* - comma separated list of spotify ids
 
 ## Tracks   
 The routes below are for getting information regarding Tracks. Ideally the track specific API would be able to do two things:
@@ -105,7 +105,7 @@ This GET request will return an array of tracks with their information. The use 
 This GET request will return an array of tracks. The tracks are determined by the ids provided, where {track_ids} is a comma separated list of tracks.
 
 #### Parameters
-- **track_ids** *(string, required)* - comma separated list of spotify ids
+- `track_ids` *(string, required)* - comma separated list of spotify ids
 
 ## Static Content
 **DEPRECATED**<br>
