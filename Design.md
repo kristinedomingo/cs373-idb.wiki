@@ -141,6 +141,8 @@ Each request is a simple GET that will respond with exact content for specific (
 This means that while this content is "static" it will reflect up to date information from Spotify's servers regarding the specific content with each new request.
 These specific routes are used for the lists used in the Artists, Albums and Tracks tabs.
 
+For Part 2 and beyond the routes have been updated to take a page number. The page number is an offset of the database.
+
 ### GET Artists from Spotify
 `/get_artists` **DEPRECATED**<br>
 This GET requests three specific artists from Spotify's Web API to use for Part 1's static content requirement.
